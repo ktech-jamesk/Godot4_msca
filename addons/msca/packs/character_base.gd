@@ -198,7 +198,7 @@ func addBlendNode(animType, pos):
 	animationTree.get_tree_root().add_node(animType, blend_node, pos)
 
 func addTransitions():
-	var file = FileAccess.open("res://addons/msca/msca_base_animations.json", FileAccess.READ)
+	var file = FileAccess.open("res://addons/msca/jsons/msca_base_animations.json", FileAccess.READ)
 	var file_content = file.get_as_text()
 	
 	var test_json_conv = JSON.new()

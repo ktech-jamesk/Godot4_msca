@@ -66,7 +66,7 @@ static func get_pos_in_palette(palette, color)->int:
 	var found:bool
 	for c in palette:
 		if c is String: c = Color(c)
-		if c.r == color.r && c.g == color.g && color.b == color.b: return pos
+		if c.r == color.r && c.g == color.g && c.b == color.b: return pos
 		pos = pos + 1
 	return -1
 
