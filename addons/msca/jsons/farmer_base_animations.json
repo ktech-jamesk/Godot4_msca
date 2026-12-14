@@ -17,7 +17,7 @@
 		},
 		"mount_bottom": {
 			"create_track": false,
-			"hframes": 8,
+			"hframes": 16,
 			"vframes": 8,
 			"visible": false,
 		},
@@ -44,7 +44,7 @@
 		},
 		"mount_bottom": {
 			"create_track": true,
-			"hframes": 8,
+			"hframes": 16,
 			"vframes": 8,
 			"visible": false,
 		},
